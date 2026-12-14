@@ -520,9 +520,11 @@ screenshots/
 - Production infrastructure monitoring.
 - Advanced AI-powered root-cause analysis.
 
----
+---16.screenshot of the result
+<img width="1080" height="650" alt="WhatsApp Image 2026-12-14 at 11 51 12 PM" src="https://github.com/user-attachments/assets/0687368f-70ec-4f7a-9d3a-1842f82596c7" />
 
-## 👨‍💻 16. Developer
+
+## 👨‍💻 17. Developer
 
 **Darshan B S**
 
@@ -532,6 +534,6 @@ GitHub: https://github.com/darshan431
 
 ---
 
-## 📄 17. License
+## 📄 18. License
 
 This project is developed for educational purposes and technical assessment demonstration.
